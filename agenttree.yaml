@@ -1,0 +1,30 @@
+# AgentTree Configuration
+# Define your AI agent hierarchy here.
+
+brand: "My AI Team"
+
+hierarchy:
+  - role: CEO
+    agent: claude-chat
+    description: "Strategic decisions and high-level vision"
+    children:
+      - role: CTO
+        agent: antigravity
+        project: "new github project"
+        description: "Architecture and technical direction"
+        children:
+          - role: Lead Engineer
+            agent: claude-code
+            project: "d--Ai-Test-Claude-Code"
+            description: "Core product development"
+          - role: DevOps Lead
+            agent: claude-code
+            project: "D--Ai-Test-Claude-Code-github-projects"
+            description: "CI/CD pipelines and deployment"
+      - role: COO
+        agent: claude-chat
+        description: "Operations, process, and hiring"
+        children:
+          - role: Content Lead
+            agent: claude-chat
+            description: "Documentation and content strategy"
